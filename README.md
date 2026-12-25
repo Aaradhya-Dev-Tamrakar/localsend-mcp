@@ -1,5 +1,7 @@
 # LocalSend MCP Server (`localsend-mcp`)
 
+<img src="docs/logo.svg" alt="localsend-mcp logo" width="120">
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Runtime: Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-green.svg)](https://nodejs.org)
 [![Protocol: LocalSend v2.1](https://img.shields.io/badge/LocalSend-v2.1-emerald.svg)](https://localsend.org)
